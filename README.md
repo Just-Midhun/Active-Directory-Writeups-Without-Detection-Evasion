@@ -1,4 +1,4 @@
-# Active Directory Penetration Testing Guide
+# Active Directory Penetration Testing Guide (Completely Based of PJPT)
 
 A comprehensive guide to Active Directory enumeration, exploitation, and post-compromise techniques based on hands-on lab experience.
 
@@ -172,7 +172,7 @@ This guide is based on hands-on lab experience and various CTF challenges. Contr
 
 - [Active Directory Security Blog](https://adsecurity.org/)
 - [HackTricks - Active Directory](https://book.hacktricks.xyz/windows-hardening/active-directory-methodology)
-- [PJPT Certification Course](https://tcm-sec.com/pjpt/)
+- [PJPT Certification Course](https://certifications.tcm-sec.com/pjpt/)
 - [TryHackMe AD Rooms](https://tryhackme.com/)
 
 ## ⚖️ License
